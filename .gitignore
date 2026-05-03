@@ -1,0 +1,18 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Tokens/credentials (nunca subir)
+*.token
+*.key
+.env
+.env.*
+
+# Binarios locales
+~/bin/gh
